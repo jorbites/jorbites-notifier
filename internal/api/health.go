@@ -5,7 +5,7 @@ import (
 	"log/slog"
 	"net/http"
 
-	"github.com/jorbush/jorbites-notifier/internal/models"
+	"github.com/jorbites/jorbites-notifier/internal/models"
 )
 
 func HealthCheckHandler(w http.ResponseWriter, r *http.Request) {

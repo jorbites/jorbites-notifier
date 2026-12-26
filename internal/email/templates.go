@@ -6,8 +6,8 @@ import (
 	"html/template"
 	"time"
 
-	"github.com/jorbush/jorbites-notifier/internal/i18n"
-	"github.com/jorbush/jorbites-notifier/internal/models"
+	"github.com/jorbites/jorbites-notifier/internal/i18n"
+	"github.com/jorbites/jorbites-notifier/internal/models"
 )
 
 const BaseTemplate = `

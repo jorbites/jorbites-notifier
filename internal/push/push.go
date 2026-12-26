@@ -12,9 +12,9 @@ import (
 	"strings"
 
 	"github.com/SherClockHolmes/webpush-go"
-	"github.com/jorbush/jorbites-notifier/config"
-	"github.com/jorbush/jorbites-notifier/internal/database"
-	"github.com/jorbush/jorbites-notifier/internal/models"
+	"github.com/jorbites/jorbites-notifier/config"
+	"github.com/jorbites/jorbites-notifier/internal/database"
+	"github.com/jorbites/jorbites-notifier/internal/models"
 )
 
 var allowedPushHosts = map[string]struct{}{

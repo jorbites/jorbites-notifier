@@ -45,7 +45,7 @@ The test suite verifies:
 ## Usage
 
 ```go
-import "github.com/jorbush/jorbites-notifier/internal/i18n"
+import "github.com/jorbites/jorbites-notifier/internal/i18n"
 
 // Get user's preferred language (defaults to "es" if nil/empty)
 language := i18n.GetUserLanguage(user)

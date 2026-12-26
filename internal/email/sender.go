@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"net/smtp"
 
-	"github.com/jorbush/jorbites-notifier/config"
-	"github.com/jorbush/jorbites-notifier/internal/models"
+	"github.com/jorbites/jorbites-notifier/config"
+	"github.com/jorbites/jorbites-notifier/internal/models"
 )
 
 type EmailSender struct {

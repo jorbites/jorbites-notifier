@@ -3,7 +3,7 @@ package i18n
 import (
 	"strings"
 
-	"github.com/jorbush/jorbites-notifier/internal/models"
+	"github.com/jorbites/jorbites-notifier/internal/models"
 )
 
 func GetUserLanguage(user *models.User) string {
