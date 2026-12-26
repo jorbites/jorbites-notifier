@@ -1,4 +1,4 @@
-module github.com/jorbush/jorbites-notifier
+module github.com/jorbites/jorbites-notifier
 
 go 1.25.0
 

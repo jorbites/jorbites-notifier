@@ -3,7 +3,7 @@ package i18n
 import (
 	"testing"
 
-	"github.com/jorbush/jorbites-notifier/internal/models"
+	"github.com/jorbites/jorbites-notifier/internal/models"
 )
 
 func TestGetUserLanguage(t *testing.T) {

@@ -5,8 +5,8 @@ import (
 	"log/slog"
 	"net/http"
 
-	"github.com/jorbush/jorbites-notifier/internal/models"
-	"github.com/jorbush/jorbites-notifier/internal/queue"
+	"github.com/jorbites/jorbites-notifier/internal/models"
+	"github.com/jorbites/jorbites-notifier/internal/queue"
 )
 
 type NotificationHandler struct {

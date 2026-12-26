@@ -5,8 +5,8 @@ import (
 	"log/slog"
 	"strings"
 
-	"github.com/jorbush/jorbites-notifier/config"
-	"github.com/jorbush/jorbites-notifier/internal/models"
+	"github.com/jorbites/jorbites-notifier/config"
+	"github.com/jorbites/jorbites-notifier/internal/models"
 	"go.mongodb.org/mongo-driver/v2/bson"
 	"go.mongodb.org/mongo-driver/v2/mongo"
 	"go.mongodb.org/mongo-driver/v2/mongo/options"

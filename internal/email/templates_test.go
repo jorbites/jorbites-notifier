@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jorbush/jorbites-notifier/internal/models"
+	"github.com/jorbites/jorbites-notifier/internal/models"
 )
 
 func TestGetEmailTemplateEscapesHTMLInjection(t *testing.T) {

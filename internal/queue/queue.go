@@ -9,12 +9,12 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/jorbush/jorbites-notifier/config"
-	"github.com/jorbush/jorbites-notifier/internal/database"
-	"github.com/jorbush/jorbites-notifier/internal/email"
-	"github.com/jorbush/jorbites-notifier/internal/i18n"
-	"github.com/jorbush/jorbites-notifier/internal/models"
-	"github.com/jorbush/jorbites-notifier/internal/push"
+	"github.com/jorbites/jorbites-notifier/config"
+	"github.com/jorbites/jorbites-notifier/internal/database"
+	"github.com/jorbites/jorbites-notifier/internal/email"
+	"github.com/jorbites/jorbites-notifier/internal/i18n"
+	"github.com/jorbites/jorbites-notifier/internal/models"
+	"github.com/jorbites/jorbites-notifier/internal/push"
 )
 
 
